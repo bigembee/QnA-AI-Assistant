@@ -1,0 +1,9 @@
+# Secrets: must never enter the Git history
+.env
+
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Downloaded embedding model
+.cache/

@@ -1,0 +1,4 @@
+id,outcome,notes
+7,partially_correct,"Reporting steps are right, but the answer also says to file a police report. The policy (06 section 2) requires that only for theft, and the question is about a lost laptop: the model applied the theft rule to a loss."
+10,partially_correct,"Opens with ""No"", but the policy (09 section 2) says Compliance decides whether the gift may be kept, returned or donated. The declaration rule is right; the yes/no verdict overstates the policy."
+12,correct,"Amount owed (NGN 150,000) and leave payout are right. Minor: says the amount ""will be deducted"" from the final salary; the policy says ""where possible""."

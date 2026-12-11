@@ -1,0 +1,18 @@
+{
+  "_comment": "Regex patterns (case-insensitive) that a correct answer must contain. Which documents must be cited comes from retrieval_labels.csv. Questions 13 to 15 are not in the documents, so a refusal is expected.",
+  "1": ["\\b20\\b"],
+  "2": ["\\b(5|five)\\b", "31 march"],
+  "3": ["(more than|over|longer than|exceeding) (2|two)|(3|three) or more"],
+  "4": ["tuesday", "thursday"],
+  "5": ["\\b21\\b"],
+  "6": ["\\b30\\b"],
+  "7": ["24 hours", "it support"],
+  "8": ["400,000"],
+  "9": ["\\b(10|ten)\\b"],
+  "10": ["15,000", "declar", "compliance"],
+  "11": ["80,000", "line manager", "finance"],
+  "12": ["150,000", "paid out"],
+  "13": [],
+  "14": [],
+  "15": []
+}

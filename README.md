@@ -150,8 +150,6 @@ Answers also vary between runs even at `temperature=0`. In an earlier run, quest
 
 ## Known limitations
 
-[WRITEUP.md](WRITEUP.md) discusses the failures, what I would improve and these limitations in more detail.
-
 - The metadata line of each policy (number, version, effective date, owner) is not indexed, so questions about it are refused.
 - Retrieval relies on meaning alone, so questions phrased very differently from the policy text rank the right section lower (question 4 ranks it 6th). Adding keyword search (hybrid retrieval) would help.
 - The model can overstate a policy, as in questions 7 and 10. The citation check confirms the quotes are real, not that the answer follows from them.
